@@ -1,0 +1,398 @@
+body {
+    background-color: rgb(22, 21, 21);
+    height: 1100px;
+
+}
+.navbar {
+    margin-top: 10px;
+    display: flex;
+    justify-content: space-between;
+    height: 50px;
+
+}
+
+.left-section {
+
+    margin-left: 95px;
+    display: flex;
+    align-items: center;
+
+}
+
+.nav-img {
+    height: 40px;
+}
+
+.middle-section {
+
+    width: 550px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 40px;
+
+}
+
+a {
+    margin-right: 44px;
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 17px;
+    color: gray;
+    transition: color 0.3s;
+
+}
+
+a:hover, a.active {
+    color: white;
+}
+
+.right-section {
+    display: flex;
+    align-items: center;
+
+}
+
+button {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: 16px;
+    background-color: rgb(58, 57, 57);
+    color: white;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    padding-left: 30px;
+    padding-right: 29px;
+    margin-right: 100px;
+    border: none;
+    border-radius: 16px;
+    cursor: pointer;
+    transition: background-color 0.5s;
+}
+
+button:hover {
+    color: rgb(58, 57, 57);
+    background-color: white;
+}
+
+.Contact{
+    display: flex;
+}
+
+.contact-info{
+    color: rgb(228, 225, 225);
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 93px;
+    margin-left: 95px;
+    margin-bottom: 28px;
+    font-weight: bold;
+}
+.mail{
+     display: flex;
+}
+.mail-icon{
+    
+    width: 70px;
+    height: 70px;
+    margin-left: 93px;
+    background-color: rgb(44, 41, 41);
+    border-radius: 8px;
+}
+.email{
+    margin-top: 21px;
+    margin-left: 22px;
+    width: 25px;
+    
+}
+.mail-msg{
+    
+    margin-left: 15px;
+}
+.mail-sub{
+    margin-left: 8px;
+    margin-top: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(119, 118, 118);
+}
+.gmail-name{
+    color: rgb(192, 191, 191);
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 7px;
+    margin-left: 7px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+.gmail-num{
+    color: rgb(192, 191, 191);
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 0;
+    margin-left: 7px;
+    font-weight: bold;
+}
+
+.Phone{
+    display: flex;
+    margin-top: 50px;
+}
+.phone-icon{
+     width: 70px;
+    height: 70px;
+    margin-left: 93px;
+    background-color: rgb(44, 41, 41);
+    border-radius: 8px;
+}
+.call{
+     margin-top: 21px;
+    margin-left: 22px;
+    width: 25px;
+}
+
+.phone-disc{
+    margin-left: 15px;
+}
+
+.phone-sub{
+     margin-left: 8px;
+    margin-top: 15px;
+    font-size: 14px;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(119, 118, 118);
+}
+.phone-num{
+     color: rgb(192, 191, 191);
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 8px;
+    margin-left: 7px;
+    font-weight: bold;
+}
+.Location{
+         display: flex;
+    margin-top:70px;
+}
+.loc-icon{
+     width: 70px;
+    height: 70px;
+    margin-left: 93px;
+    background-color: rgb(44, 41, 41);
+    border-radius: 8px;
+}
+.locate{
+     margin-top: 21px;
+    margin-left: 22px;
+    width: 25px;
+}
+.loc-disc{
+     margin-left: 15px;
+}
+.loc-sub{
+ margin-left: 8px;
+    margin-top: 15px;
+    font-size: 14px;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(119, 118, 118);    
+}
+.cur-loc{
+    color: rgb(192, 191, 191);
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 7px;
+    margin-left: 7px;
+    font-weight: bold;
+    margin-bottom: 5px;    
+}
+
+.Social-info{
+    color: rgb(228, 225, 225);
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 55px;
+    margin-left: 93px;
+    margin-bottom: 28px;
+    font-weight: bold;
+}
+
+.social-icons{
+    display: flex;
+}
+
+
+
+
+.insta-icon{
+      width: 85px;
+    height: 85px;
+    margin-left: 93px;
+    background-color: rgb(44, 41, 41);
+    border-radius: 50px;
+    cursor: pointer;
+    transition: background-color 0.5s;
+}
+.insta-icon:hover{
+    background-color: white;
+    
+}
+.instagram{
+    margin-top: 30px;
+    margin-left: 30px;
+    width: 25px;
+    border-radius: 5px;
+}
+
+.browser-icon{
+    width: 85px;
+    height: 85px;
+    margin-left: 18px;
+    background-color: rgb(44, 41, 41);
+    border-radius: 50px;
+    cursor: pointer;
+    transition: background-color 0.5s;
+}
+.browser-icon:hover{
+    background-color: white;
+}
+.browser{
+     margin-top: 30px;
+    margin-left: 30px;
+    width: 25px;
+    border-radius: 15px;
+}
+
+.work-form{
+
+    margin-top: 90px;
+    margin-left: 160px;
+    width: 760px;
+    border-radius: 30px;
+    background-color: rgb(29, 28, 28);
+    position: relative;
+}
+.corner-pic{
+    position: absolute;
+    right: 47px;
+}
+.work-toget{
+    margin-top: 40px;
+    margin-left: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    font-size: 48px;
+    margin-bottom: 30px;
+    
+}
+.toget{
+    color: rgb(78, 98, 167);
+}
+.name{
+    color: white;
+    margin-left: 40px;
+    width: 660px;
+    padding-top: 18px;
+    padding-bottom: 18px;
+    padding-left: 18px;
+    font-size: 15px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    background-color: rgb(37, 37, 37);
+    border: none;
+}
+.EMAIL{
+    color: white;
+     margin-left: 40px;
+    width: 660px;
+    padding-top: 18px;
+    padding-bottom: 18px;
+    padding-left: 18px;
+    font-size: 15px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    background-color: rgb(37, 37, 37);
+    border: none;
+}
+.Subject{
+    color: white;
+    margin-left: 40px;
+    width: 660px;
+    padding-top: 18px;
+    padding-bottom: 18px;
+    padding-left: 18px;
+    font-size: 15px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    background-color: rgb(37, 37, 37);
+    border: none;
+}
+.txt-area{
+    color: white;
+    margin-left: 40px;
+    width: 660px;
+    height: 110px;
+    padding-top: 18px;
+    padding-bottom: 18px;
+    padding-left: 18px;
+    font-size: 15px;
+    border-radius: 10px;
+    background-color: rgb(37, 37, 37);
+    border: none;
+}
+
+.send-msg{
+    margin-top: 12px;
+    margin-left: 40px;
+    width: 680px;
+    padding-top: 18px;
+    padding-bottom: 18px;
+    padding-left: 18px;
+    font-size: 15px;
+    border-radius: 10px;
+}
+
+.footer-img {
+    width: 70px;
+    margin-left: 633px;
+    margin-bottom: 55px;
+    margin-top: 130px;
+}
+
+.footer-nav-img {
+    width: 70px;
+}
+
+.footer-nav {
+
+    width: 445px;
+    margin-left: 505px;
+    margin-bottom: 40px;
+}
+
+.footer-middle-section a {
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.footer-middle-section a:hover {
+    color: white;
+}
+
+.footer {
+
+    width: 350px;
+    margin-left: 515px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(141, 139, 139);
+    font-size: 14px;
+
+}
+
+.footer-name {
+    color: rgb(78, 97, 167);
+    font-weight: bold;
+}
+
+
+
+
+
+
+

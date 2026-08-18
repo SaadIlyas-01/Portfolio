@@ -1,0 +1,434 @@
+body {
+    background-color: rgb(22, 21, 21);
+    height: 1853px;
+}
+
+.navbar {
+    margin-top: 10px;
+    display: flex;
+    justify-content: space-between;
+    height: 50px;
+
+}
+
+.left-section {
+
+    margin-left: 95px;
+    display: flex;
+    align-items: center;
+
+}
+
+.nav-img {
+    height: 40px;
+}
+
+.middle-section {
+
+    width: 550px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 40px;
+
+}
+
+a {
+    margin-right: 44px;
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 17px;
+    color: gray;
+    transition: color 0.3s;
+
+}
+
+a:hover,
+a.active {
+    color: white;
+}
+
+.right-section {
+    display: flex;
+    align-items: center;
+
+}
+
+button {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: 16px;
+    background-color: rgb(58, 57, 57);
+    color: white;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    padding-left: 30px;
+    padding-right: 29px;
+    margin-right: 100px;
+    border: none;
+    border-radius: 16px;
+    cursor: pointer;
+    transition: background-color 0.5s;
+}
+
+button:hover {
+    color: rgb(58, 57, 57);
+    background-color: white;
+}
+
+.work-projects {
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 120px;
+    color: white;
+    font-size: 71px;
+    padding-left: 400px;
+    font-weight: bold;
+
+}
+
+.all-projects {
+    display: flex;
+}
+
+.game-img {
+    width: 365px;
+    height: 430px;
+    margin-top: 60px;
+    margin-left: 100px;
+    border-radius: 30px;
+    background-color: rgb(37, 37, 37);
+}
+
+.gun {
+    margin-top: 25px;
+    margin-left: 33px;
+    width: 300px;
+    height: 300px;
+}
+
+.fps-text {
+    margin-left: 26px;
+    margin-top: 10px;
+    color: rgb(150, 150, 150);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 24px;
+
+}
+
+.battle {
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    font-weight: bold;
+    margin-top: 10px;
+    margin-left: 26px;
+    font-size: 20px;
+
+}
+
+.WEB-AR {
+    width: 365px;
+    height: 430px;
+    margin-top: 60px;
+    margin-left: 23px;
+    border-radius: 30px;
+    background-color: rgb(37, 37, 37);
+}
+
+.WEB-img {
+    margin-top: 25px;
+    margin-left: 33px;
+    width: 300px;
+    height: 300px;
+
+}
+
+.WEB-text {
+    margin-left: 26px;
+    margin-top: 10px;
+    color: rgb(150, 150, 150);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 24px;
+}
+
+.WEB-handle {
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    font-weight: bold;
+    margin-top: 10px;
+    margin-left: 26px;
+    font-size: 20px;
+}
+
+.hyper-casual {
+
+    width: 365px;
+    height: 430px;
+    margin-top: 60px;
+    margin-left: 23px;
+    border-radius: 30px;
+    background-color: rgb(37, 37, 37);
+}
+
+.blocks-img {
+    margin-top: 25px;
+    margin-left: 33px;
+    width: 300px;
+    height: 300px;
+    border-radius: 75px;
+}
+
+.block-text {
+    margin-left: 26px;
+    margin-top: 10px;
+    color: rgb(150, 150, 150);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 24px;
+}
+
+.stack {
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    font-weight: bold;
+    margin-top: 10px;
+    margin-left: 26px;
+    font-size: 20px;
+}
+
+.Games {
+    
+    width: 365px;
+    height: 430px;
+    margin-top: 25px;
+    margin-left: 100px;
+    border-radius: 30px;
+    background-color: rgb(37, 37, 37);
+}
+
+.escape {
+    margin-top: 25px;
+    margin-left: 23px;
+    width: 320px;
+    height: 300px;
+}
+
+.html-text {
+    margin-left: 26px;
+    margin-top: 10px;
+    color: rgb(150, 150, 150);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 25px;
+}
+
+.game-name {
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    font-weight: bold;
+    margin-top: 10px;
+    margin-left: 26px;
+    font-size: 20px;
+}
+
+.work-section {
+    display: flex;
+    margin-bottom: 130px;
+    margin-top: 45px;
+}
+
+.numbers {
+
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    width: 560px;
+    height: 230px;
+    margin-left: 100px;
+    border-radius: 25px;
+    background-color: rgb(37, 37, 37);
+
+}
+
+.experience {
+    /*margin-left: 15px;*/
+    /*margin-right: 70px;*/
+    width: 150px;
+    height: 170px;
+    border-radius: 25px;
+    background-color: rgb(32, 30, 30);
+}
+
+.store {
+
+    /*margin-right: 70px;*/
+    height: 170px;
+    width: 150px;
+    border-radius: 25px;
+    background-color: rgb(32, 30, 30);
+}
+
+.works {
+
+    /*margin-right: 50px;*/
+    height: 170px;
+    width: 150px;
+    border-radius: 25px;
+    background-color: rgb(32, 30, 30);
+}
+
+.exp-year {
+    padding-top: 35px;
+    padding-left: 42px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 35px;
+    color: white;
+    margin-bottom: 20px;
+
+}
+
+.year {
+    margin-left: 52px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(104, 100, 100);
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.exp {
+    margin-left: 33px;
+    line-height: 26px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(104, 100, 100);
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.store-num {
+    padding-top: 35px;
+    padding-left: 43px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 35px;
+    color: white;
+    margin-bottom: 20px;
+
+}
+
+.MAU {
+    margin-left: 36px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(104, 100, 100);
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.store-on {
+    margin-left: 25px;
+    line-height: 26px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(104, 100, 100);
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.work-num {
+    padding-top: 35px;
+    padding-left: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 35px;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.tot-pro {
+    margin-left: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(104, 100, 100);
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.final {
+    margin-left: 47px;
+    line-height: 26px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(104, 100, 100);
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.work-together {
+    background-color: rgb(37, 37, 37);
+    width: 550px;
+    margin-left: 20px;
+    border-radius: 25px;
+    position: relative;
+
+}
+.corner-pic{
+    position: absolute;
+    left: 30px;
+}
+
+.work-head {
+    margin-left: 25px;
+    margin-top: 85px;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 46px;
+
+
+}
+
+.together {
+
+    margin-left: 25px;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 46px;
+
+}
+
+.toget {
+    color: rgb(78, 98, 167);
+    font-weight: bold;
+}
+
+.footer-img {
+    width: 70px;
+    margin-left: 633px;
+    margin-bottom: 55px;
+}
+
+.footer-nav-img {
+    width: 70px;
+}
+
+.footer-nav {
+
+    width: 445px;
+    margin-left: 505px;
+    margin-bottom: 40px;
+}
+
+.footer-middle-section a {
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.footer-middle-section a:hover {
+    color: white;
+}
+
+.footer {
+
+    width: 350px;
+    margin-left: 515px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(141, 139, 139);
+    font-size: 14px;
+
+}
+
+.footer-name {
+    color: rgb(78, 97, 167);
+    font-weight: bold;
+}

@@ -1,0 +1,459 @@
+body {
+    background-color: rgb(22, 21, 21);
+    height: 1575px;
+}
+
+.navbar {
+    margin-top: 10px;
+    display: flex;
+    justify-content: space-between;
+    height: 50px;
+
+}
+
+.left-section {
+
+    margin-left: 95px;
+    display: flex;
+    align-items: center;
+
+}
+
+.nav-img {
+    height: 40px;
+}
+
+.middle-section {
+
+    width: 550px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 40px;
+
+}
+
+a {
+    margin-right: 44px;
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 17px;
+    color: gray;
+    transition: color 0.3s;
+
+}
+
+a:hover,
+a.active {
+    color: white;
+}
+
+.right-section {
+    display: flex;
+    align-items: center;
+
+}
+
+button {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: 16px;
+    background-color: rgb(58, 57, 57);
+    color: white;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    padding-left: 30px;
+    padding-right: 29px;
+    margin-right: 100px;
+    border: none;
+    border-radius: 16px;
+    cursor: pointer;
+    transition: background-color 0.5s;
+}
+
+button:hover {
+    color: rgb(58, 57, 57);
+    background-color: white;
+}
+
+.About {
+    display: flex;
+    margin-top: 70px;
+    height: 450px;
+}
+
+.About-img {
+    height: 350px;
+    width: 360px;
+    margin-top: 20px;
+    margin-left: 100px;
+    border-radius: 25px;
+    background-color: rgb(32, 30, 30);
+}
+
+.img {
+    height: 300px;
+    width: 290px;
+    border-radius: 25px;
+    margin-top: 23px;
+    margin-left: 38px;
+}
+
+.summary {
+
+    margin-left: 20px;
+}
+
+.About-head {
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 20px;
+    margin-left: 80px;
+    color: white;
+    font-weight: 500px;
+    font-size: 75px;
+
+}
+
+.About-description {
+    margin-top: 10px;
+    height: 340px;
+    width: 750px;
+    border-radius: 25px;
+    background-color: rgb(37, 37, 37);
+    position: relative;
+}
+.corner-pic{
+    position: absolute;
+    left: 30px;
+}
+
+.About-name {
+    padding-top: 120px;
+    margin-left: 35px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.description {
+
+    margin-left: 35px;
+    color: rgb(150, 150, 150);
+    font-family: Arial, Helvetica, sans-serif;
+    width: 650px;
+    line-height: 24px;
+    font-weight: bold;
+
+
+}
+
+.Experience-Education {
+    display: flex;
+    margin-top: 10px;
+}
+
+.exp-ind {
+
+    margin-top: 28px;
+    width: 555px;
+    height: 300px;
+    margin-left: 98px;
+    border-radius: 28px;
+    background-color: rgb(37, 37, 37);
+}
+
+.exp-edu {
+    padding-left: 30px;
+    padding-top: 32px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(150, 150, 150);
+    font-size: 27px;
+}
+
+.year-exp {
+    padding-left: 30px;
+    margin-top: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(105, 100, 100);
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.unity {
+    padding-left: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(150, 150, 150);
+    font-size: 33px;
+}
+
+.industry {
+    padding-left: 30px;
+    margin-top: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(105, 100, 100);
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.game {
+    padding-left: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(150, 150, 150);
+    font-size: 33px;
+}
+
+.dist {
+    padding-left: 30px;
+    margin-top: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(105, 100, 100);
+    font-size: 13px;
+    font-weight: bold;
+
+}
+
+.Education {
+    margin-top: 28px;
+    margin-left: 23px;
+    width: 550px;
+    height: 200px;
+    border-radius: 28px;
+    background-color: rgb(37, 37, 37);
+}
+
+.edu {
+    padding-left: 30px;
+    padding-top: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(150, 150, 150);
+    font-size: 27px;
+
+}
+
+.edu-year {
+    margin-top: 12px;
+    padding-left: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(105, 100, 100);
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.cs {
+    padding-left: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(150, 150, 150);
+    font-size: 32px;
+}
+
+.uni {
+    padding-left: 30px;
+    margin-top: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(105, 100, 100);
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.work-section {
+    display: flex;
+    margin-bottom: 130px;
+    margin-top: 25px;
+}
+
+.numbers {
+
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    width: 560px;
+    height: 230px;
+    margin-left: 100px;
+    border-radius: 25px;
+    background-color: rgb(37, 37, 37);
+
+}
+
+.experience {
+    /*margin-left: 15px;*/
+    /*margin-right: 70px;*/
+    width: 150px;
+    height: 170px;
+    border-radius: 25px;
+    background-color: rgb(32, 30, 30);
+}
+
+.store {
+
+    /*margin-right: 70px;*/
+    height: 170px;
+    width: 150px;
+    border-radius: 25px;
+    background-color: rgb(32, 30, 30);
+}
+
+.works {
+
+    /*margin-right: 50px;*/
+    height: 170px;
+    width: 150px;
+    border-radius: 25px;
+    background-color: rgb(32, 30, 30);
+}
+
+.exp-year {
+    padding-top: 35px;
+    padding-left: 42px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 35px;
+    color: white;
+    margin-bottom: 20px;
+
+}
+
+.year {
+    margin-left: 52px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(104, 100, 100);
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.exp {
+    margin-left: 33px;
+    line-height: 26px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(104, 100, 100);
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.store-num {
+    padding-top: 35px;
+    padding-left: 43px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 35px;
+    color: white;
+    margin-bottom: 20px;
+
+}
+
+.MAU {
+    margin-left: 36px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(104, 100, 100);
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.store-on {
+    margin-left: 25px;
+    line-height: 26px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(104, 100, 100);
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.work-num {
+    padding-top: 35px;
+    padding-left: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 35px;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.tot-pro {
+    margin-left: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(104, 100, 100);
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.final {
+    margin-left: 47px;
+    line-height: 26px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(104, 100, 100);
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.work-together {
+    background-color: rgb(37, 37, 37);
+    width: 550px;
+    margin-left: 20px;
+    border-radius: 25px;
+    position: relative;
+
+}
+
+.work-head {
+    margin-left: 25px;
+    margin-top: 85px;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 46px;
+
+
+}
+
+.together {
+
+    margin-left: 25px;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 46px;
+
+}
+
+.toget {
+    color: rgb(78, 98, 167);
+    font-weight: bold;
+}
+
+.footer-img {
+    width: 70px;
+    margin-left: 633px;
+    margin-bottom: 55px;
+}
+
+.footer-nav-img {
+    width: 70px;
+}
+
+.footer-nav {
+
+    width: 445px;
+    margin-left: 505px;
+    margin-bottom: 40px;
+}
+
+.footer-middle-section a {
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.footer-middle-section a:hover {
+    color: white;
+}
+
+.footer {
+
+    width: 350px;
+    margin-left: 515px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(141, 139, 139);
+    font-size: 14px;
+
+}
+
+.footer-name {
+    color: rgb(78, 97, 167);
+    font-weight: bold;
+}
